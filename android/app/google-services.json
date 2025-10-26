@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "494719411029",
+    "project_id": "practice-f2d2e",
+    "storage_bucket": "practice-f2d2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494719411029:android:3e6eef1a73837c954085dc",
+        "android_client_info": {
+          "package_name": "com.mycompany.practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg6s3BaiHNIPVLWVcB8YFMvmFfxzZFWNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
